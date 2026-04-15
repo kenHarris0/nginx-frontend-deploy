@@ -16,8 +16,8 @@ export default function LandingPage() {
       }}>
         <h2>MyApp</h2>
         <div>
-          <button style={btn}>Login</button>
-          <button style={{ ...btn, marginLeft: "10px" }}>Signup</button>
+          <button style={btn} onClick={() => navv('/login')}>Login</button>
+          <button style={{ ...btn, marginLeft: "10px" }} onClick={() => navv('/register')}>Signup</button>
         </div>
       </nav>
 
